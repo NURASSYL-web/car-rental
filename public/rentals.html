@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header{
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(0, 179, 255);
+            color: white;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+            margin-left: 10px;
+        }
+
+        main{
+            padding: 20px;
+        }
+
+        .Profile{
+            display: flex;
+            gap: 40px;
+        }
+
+       .photo{
+        width: 120px;
+        height: 120px;
+        display: grid;
+        place-items: center;
+        background-color: rgb(171, 171, 171);
+        border-radius: 20px;
+       }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>City Car Rental</h1>
+
+        <nav> 
+            <a href="cars.html">Cars</a>
+            <a href="rentals.html">My Rentals</a>
+            <a href="manager.html">Manager</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>My Cars</h2>
+
+        <div class="Profile">
+            <div class="photo">Photo</div>
+
+            <div class="info">
+                <p><b>First Name: </b> Nurassyl</p>
+                <p><b>Last Name: </b> Temirkhan</p>
+                <p><b>Phone Number: </b> +7 776 660 91 31</p>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header{
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(0, 179, 255);
+            color: white;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+            margin-left: 10px;
+        }
+</style>
+
+<body>
+    <header>
+        <h1>City Car Rental</h1>
+
+        <nav> 
+            <a href="cars.html">Cars</a>
+            <a href="rentals.html">My Rentals</a>
+            <a href="manager.html">Manager</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Add Cars</h2>
+
+        <input id="name" placeholder="name">
+        <input id="cost" type="number" placeholder="cost">
+        <button onclick="addCars()">Add</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
