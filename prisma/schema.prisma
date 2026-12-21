@@ -15,14 +15,23 @@ datasource db {
 }
 
 model Car{
-  id          Int @id @default(autoincrement())
-  name        String 
-  cost        Int
+  id   Int     @id @default(autoincrement())
+  name String 
+  type String
+  cost Int
 }
 
-model User {
-  id          Int @id @default(autoincrement())
-  first_name  String
-  last_name   String
-  cars_rented Int
+model User{
+  id           Int     @id @default(autoincrement())
+  frist_name   String
+  last_name    String
+  phone_number Int
 }
+
+model Manager{
+  id           Int     @id @default(autoincrement())
+  frist_name   String
+  last_name    String
+}
+
+
